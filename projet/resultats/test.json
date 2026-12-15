@@ -1,0 +1,4025 @@
+{
+ "toles": {
+  "référence (SVM + seuillage)": {
+   "seuil": 0.04,
+   "map50": 0.26275158399918036,
+   "ap50": [
+    0.010226502102265021,
+    0.22377094298259004,
+    0.4395039066906192,
+    0.17021132833775265,
+    0.11235537176287033,
+    0.6204414521189852
+   ],
+   "cout_par_image": 89.76666666666667,
+   "rappel": 0.6713384723195515,
+   "rappel_bon_type": 0.6594253679046952,
+   "precision": 0.41364421416234887,
+   "fausses_par_image": 2.263333333333333,
+   "sans_alerte": 1,
+   "total": [
+    230,
+    350,
+    313,
+    145,
+    202,
+    187
+   ],
+   "vus": [
+    109,
+    230,
+    243,
+    113,
+    115,
+    148
+   ],
+   "mal_nommes": [
+    0,
+    5,
+    12,
+    0,
+    0,
+    0
+   ],
+   "manques": [
+    121,
+    120,
+    70,
+    32,
+    87,
+    39
+   ],
+   "fausses": [
+    362,
+    493,
+    133,
+    171,
+    97,
+    102
+   ],
+   "confusion": [
+    [
+     109,
+     0,
+     0,
+     0,
+     0,
+     0,
+     121
+    ],
+    [
+     0,
+     225,
+     4,
+     1,
+     0,
+     0,
+     120
+    ],
+    [
+     0,
+     0,
+     231,
+     12,
+     0,
+     0,
+     70
+    ],
+    [
+     0,
+     0,
+     0,
+     113,
+     0,
+     0,
+     32
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     115,
+     0,
+     87
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     148,
+     39
+    ]
+   ],
+   "ic_cout": [
+    82.83145833333333,
+    97.344375
+   ],
+   "ic_rappel": [
+    0.6459722041143678,
+    0.6951756356653676
+   ],
+   "zone_saine": {
+    "alertes": 713,
+    "surface_saine_en_images": 360.71572500000013,
+    "alertes_par_tole_saine": 1.9766257764337825
+   },
+   "par_taille": [
+    {
+     "de": 0,
+     "a": 0.03,
+     "n": 187,
+     "rappel": 0.45454545454545453
+    },
+    {
+     "de": 0.03,
+     "a": 0.1,
+     "n": 459,
+     "rappel": 0.6579520697167756
+    },
+    {
+     "de": 0.1,
+     "a": 0.3,
+     "n": 572,
+     "rappel": 0.7045454545454546
+    },
+    {
+     "de": 0.3,
+     "a": 1,
+     "n": 209,
+     "rappel": 0.8038277511961722
+    }
+   ],
+   "type_image": 0.995,
+   "frequences": [
+    {
+     "frequence": 1.0,
+     "seuil": 0.04,
+     "rappel": 0.6713384723195515,
+     "alertes_par_tole_saine": 1.9766257764337825,
+     "cout": 89.76666666666667,
+     "cout_sans_controle": 237.83333333333334
+    },
+    {
+     "frequence": 0.2,
+     "seuil": 0.04,
+     "rappel": 0.6713384723195515,
+     "alertes_par_tole_saine": 1.9766257764337825,
+     "cout": 25.859836439068463,
+     "cout_sans_controle": 47.56666666666667
+    },
+    {
+     "frequence": 0.05,
+     "seuil": 0.375,
+     "rappel": 0.29011913104414855,
+     "alertes_par_tole_saine": 0.18296956696301492,
+     "cout": 9.379938776407656,
+     "cout_sans_controle": 11.891666666666667
+    },
+    {
+     "frequence": 0.01,
+     "seuil": 0.475,
+     "rappel": 0.1051156271899089,
+     "alertes_par_tole_saine": 0.013861330830531433,
+     "cout": 2.198030254277797,
+     "cout_sans_controle": 2.3783333333333334
+    }
+   ],
+   "robustesse": {
+    "flou léger": {
+     "cout_par_image": 158.0,
+     "rappel": 0.40014015416958654,
+     "rappel_bon_type": 0.16888577435178698,
+     "map50": 0.09924076133969133,
+     "fausses_par_image": 1.9666666666666666
+    },
+    "flou fort": {
+     "cout_par_image": 185.83333333333334,
+     "rappel": 0.33076384022424665,
+     "rappel_bon_type": 0.10721793973370708,
+     "map50": 0.08783361462403506,
+     "fausses_par_image": 4.27
+    },
+    "éclairage divisé par 2": {
+     "cout_par_image": 107.69166666666666,
+     "rappel": 0.6103714085494043,
+     "rappel_bon_type": 0.5494043447792571,
+     "map50": 0.22143324747206916,
+     "fausses_par_image": 2.715
+    },
+    "éclairage multiplié par 1,5": {
+     "cout_par_image": 123.26666666666667,
+     "rappel": 0.5529081990189209,
+     "rappel_bon_type": 0.4099509460406447,
+     "map50": 0.15601317283687174,
+     "fausses_par_image": 2.7066666666666666
+    },
+    "bruit léger": {
+     "cout_par_image": 133.00833333333333,
+     "rappel": 0.5024526979677646,
+     "rappel_bon_type": 0.3770147161878066,
+     "map50": 0.16141461616947614,
+     "fausses_par_image": 2.3383333333333334
+    },
+    "bruit fort": {
+     "cout_par_image": 160.08333333333334,
+     "rappel": 0.43237561317449197,
+     "rappel_bon_type": 0.2025227750525578,
+     "map50": 0.12256073745225554,
+     "fausses_par_image": 3.9233333333333333
+    }
+   }
+  },
+  "détecteur (YOLOv8n)": {
+   "seuil": 0.06,
+   "map50": 0.7313978584645344,
+   "ap50": [
+    0.415127359731705,
+    0.7874274128036548,
+    0.9302553626093545,
+    0.7998242672207152,
+    0.5260975845386283,
+    0.9296551638831487
+   ],
+   "cout_par_image": 25.166666666666668,
+   "rappel": 0.9432375613174492,
+   "rappel_bon_type": 0.9397337070777856,
+   "precision": 0.4919590643274854,
+   "fausses_par_image": 2.316666666666667,
+   "sans_alerte": 0,
+   "total": [
+    230,
+    350,
+    313,
+    145,
+    202,
+    187
+   ],
+   "vus": [
+    217,
+    330,
+    302,
+    128,
+    187,
+    182
+   ],
+   "mal_nommes": [
+    0,
+    4,
+    0,
+    1,
+    0,
+    0
+   ],
+   "manques": [
+    13,
+    20,
+    11,
+    17,
+    15,
+    5
+   ],
+   "fausses": [
+    380,
+    362,
+    143,
+    61,
+    325,
+    119
+   ],
+   "confusion": [
+    [
+     217,
+     0,
+     0,
+     0,
+     0,
+     0,
+     13
+    ],
+    [
+     0,
+     326,
+     1,
+     0,
+     2,
+     1,
+     20
+    ],
+    [
+     0,
+     0,
+     302,
+     0,
+     0,
+     0,
+     11
+    ],
+    [
+     0,
+     0,
+     1,
+     127,
+     0,
+     0,
+     17
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     187,
+     0,
+     15
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     182,
+     5
+    ]
+   ],
+   "ic_cout": [
+    22.007916666666667,
+    28.558541666666667
+   ],
+   "ic_rappel": [
+    0.9294452124846244,
+    0.954901172976717
+   ],
+   "zone_saine": {
+    "alertes": 437,
+    "surface_saine_en_images": 360.71572500000013,
+    "alertes_par_tole_saine": 1.2114803145884472
+   },
+   "par_taille": [
+    {
+     "de": 0,
+     "a": 0.03,
+     "n": 187,
+     "rappel": 0.9090909090909091
+    },
+    {
+     "de": 0.03,
+     "a": 0.1,
+     "n": 459,
+     "rappel": 0.9259259259259259
+    },
+    {
+     "de": 0.1,
+     "a": 0.3,
+     "n": 572,
+     "rappel": 0.9597902097902098
+    },
+    {
+     "de": 0.3,
+     "a": 1,
+     "n": 209,
+     "rappel": 0.9665071770334929
+    }
+   ],
+   "type_image": 0.9833333333333333,
+   "frequences": [
+    {
+     "frequence": 1.0,
+     "seuil": 0.06,
+     "rappel": 0.9432375613174492,
+     "alertes_par_tole_saine": 1.2114803145884472,
+     "cout": 25.166666666666668,
+     "cout_sans_controle": 237.83333333333334
+    },
+    {
+     "frequence": 0.2,
+     "seuil": 0.08,
+     "rappel": 0.918009810791871,
+     "alertes_par_tole_saine": 1.0035603521304757,
+     "cout": 9.734241408521903,
+     "cout_sans_controle": 47.56666666666667
+    },
+    {
+     "frequence": 0.05,
+     "seuil": 0.2,
+     "rappel": 0.7869656622284513,
+     "alertes_par_tole_saine": 0.415839924915943,
+     "cout": 4.664406310017396,
+     "cout_sans_controle": 11.891666666666667
+    },
+    {
+     "frequence": 0.01,
+     "seuil": 0.475,
+     "rappel": 0.562718990889979,
+     "alertes_par_tole_saine": 0.06653438798655088,
+     "cout": 1.3729285538667602,
+     "cout_sans_controle": 2.3783333333333334
+    }
+   ],
+   "robustesse": {
+    "flou léger": {
+     "cout_par_image": 73.09166666666667,
+     "rappel": 0.728801681850035,
+     "rappel_bon_type": 0.662228451296426,
+     "map50": 0.4654141036393901,
+     "fausses_par_image": 1.4016666666666666
+    },
+    "flou fort": {
+     "cout_par_image": 106.0,
+     "rappel": 0.5928521373510862,
+     "rappel_bon_type": 0.46811492641906094,
+     "map50": 0.2663278235618562,
+     "fausses_par_image": 1.24
+    },
+    "éclairage divisé par 2": {
+     "cout_par_image": 30.766666666666666,
+     "rappel": 0.9152067274001402,
+     "rappel_bon_type": 0.9074982480728802,
+     "map50": 0.7185925056847795,
+     "fausses_par_image": 2.0833333333333335
+    },
+    "éclairage multiplié par 1,5": {
+     "cout_par_image": 28.4,
+     "rappel": 0.933426769446391,
+     "rappel_bon_type": 0.9278206026629292,
+     "map50": 0.7041221371963792,
+     "fausses_par_image": 2.486666666666667
+    },
+    "bruit léger": {
+     "cout_par_image": 87.175,
+     "rappel": 0.6713384723195515,
+     "rappel_bon_type": 0.6580238262088297,
+     "map50": 0.4407175088359798,
+     "fausses_par_image": 1.7383333333333333
+    },
+    "bruit fort": {
+     "cout_par_image": 157.58333333333334,
+     "rappel": 0.3686054660126139,
+     "rappel_bon_type": 0.28521373510861947,
+     "map50": 0.15885889234345266,
+     "fausses_par_image": 1.0866666666666667
+    }
+   }
+  }
+ },
+ "rares": {
+  "lignes": [
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.9428571428571428,
+    "rappel_rare_bon_type": 0.9314285714285714,
+    "ap50_rare": 0.7874274128036548,
+    "fausses_rare": 362,
+    "cout_par_defaut_rare": 11.0,
+    "cout_par_image": 25.166666666666668,
+    "map50_autres": 0.7201919475967103
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.06,
+     0.125,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.9085714285714286,
+    "rappel_rare_bon_type": 0.8971428571428571,
+    "ap50_rare": 0.7874274128036548,
+    "fausses_rare": 222,
+    "cout_par_defaut_rare": 12.428571428571429,
+    "cout_par_image": 26.0,
+    "map50_autres": 0.7201919475967103
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.8485714285714285,
+    "rappel_rare_bon_type": 0.8342857142857143,
+    "ap50_rare": 0.6757633367050686,
+    "fausses_rare": 319,
+    "cout_par_defaut_rare": 19.84285714285714,
+    "cout_par_image": 33.81666666666667,
+    "map50_autres": 0.7135886124224898
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.06,
+     0.03,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.8771428571428571,
+    "rappel_rare_bon_type": 0.8628571428571429,
+    "ap50_rare": 0.6757633367050686,
+    "fausses_rare": 539,
+    "cout_par_defaut_rare": 20.12857142857143,
+    "cout_par_image": 33.983333333333334,
+    "map50_autres": 0.7135886124224898
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.88,
+    "rappel_rare_bon_type": 0.8457142857142858,
+    "ap50_rare": 0.6002465493572522,
+    "fausses_rare": 343,
+    "cout_par_defaut_rare": 17.242857142857144,
+    "cout_par_image": 30.358333333333334,
+    "map50_autres": 0.7241903305149988
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.88,
+    "rappel_rare_bon_type": 0.8457142857142858,
+    "ap50_rare": 0.6002465493572522,
+    "fausses_rare": 343,
+    "cout_par_defaut_rare": 17.242857142857144,
+    "cout_par_image": 30.358333333333334,
+    "map50_autres": 0.7241903305149988
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.8942857142857142,
+    "rappel_rare_bon_type": 0.8742857142857143,
+    "ap50_rare": 0.6347820922086125,
+    "fausses_rare": 528,
+    "cout_par_defaut_rare": 18.314285714285713,
+    "cout_par_image": 31.875,
+    "map50_autres": 0.7195808304162561
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.8942857142857142,
+    "rappel_rare_bon_type": 0.8742857142857143,
+    "ap50_rare": 0.6347820922086125,
+    "fausses_rare": 528,
+    "cout_par_defaut_rare": 18.314285714285713,
+    "cout_par_image": 31.875,
+    "map50_autres": 0.7195808304162561
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.9371428571428572,
+    "rappel_rare_bon_type": 0.9285714285714286,
+    "ap50_rare": 0.7983160537683822,
+    "fausses_rare": 322,
+    "cout_par_defaut_rare": 10.971428571428572,
+    "cout_par_image": 27.441666666666666,
+    "map50_autres": 0.7194830346610216
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.06,
+     0.1,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.9114285714285715,
+    "rappel_rare_bon_type": 0.9028571428571428,
+    "ap50_rare": 0.7983160537683822,
+    "fausses_rare": 219,
+    "cout_par_defaut_rare": 12.071428571428571,
+    "cout_par_image": 28.083333333333332,
+    "map50_autres": 0.7194830346610216
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.8628571428571429,
+    "rappel_rare_bon_type": 0.8371428571428572,
+    "ap50_rare": 0.634040778613574,
+    "fausses_rare": 450,
+    "cout_par_defaut_rare": 20.4,
+    "cout_par_image": 31.575,
+    "map50_autres": 0.7120551787313036
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.07,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.8371428571428572,
+    "rappel_rare_bon_type": 0.8114285714285714,
+    "ap50_rare": 0.634040778613574,
+    "fausses_rare": 300,
+    "cout_par_defaut_rare": 20.82857142857143,
+    "cout_par_image": 31.825,
+    "map50_autres": 0.7120551787313036
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.7714285714285715,
+    "rappel_rare_bon_type": 0.7342857142857143,
+    "ap50_rare": 0.5677990709712729,
+    "fausses_rare": 190,
+    "cout_par_defaut_rare": 25.942857142857143,
+    "cout_par_image": 35.291666666666664,
+    "map50_autres": 0.7136003861348929
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.06,
+     0.02,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.8228571428571428,
+    "rappel_rare_bon_type": 0.7857142857142857,
+    "ap50_rare": 0.5677990709712729,
+    "fausses_rare": 328,
+    "cout_par_defaut_rare": 22.771428571428572,
+    "cout_par_image": 33.44166666666667,
+    "map50_autres": 0.7136003861348929
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.86,
+    "rappel_rare_bon_type": 0.8314285714285714,
+    "ap50_rare": 0.5956484482139734,
+    "fausses_rare": 354,
+    "cout_par_defaut_rare": 19.34285714285714,
+    "cout_par_image": 30.741666666666667,
+    "map50_autres": 0.718244529695335
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.01,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.9028571428571428,
+    "rappel_rare_bon_type": 0.8742857142857143,
+    "ap50_rare": 0.5956484482139734,
+    "fausses_rare": 755,
+    "cout_par_defaut_rare": 20.785714285714285,
+    "cout_par_image": 31.433333333333334,
+    "map50_autres": 0.718244529695335
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.07,
+     0.07,
+     0.07,
+     0.07,
+     0.07,
+     0.07
+    ],
+    "rappel_rare": 0.9485714285714286,
+    "rappel_rare_bon_type": 0.94,
+    "ap50_rare": 0.8059611556023552,
+    "fausses_rare": 332,
+    "cout_par_defaut_rare": 9.971428571428572,
+    "cout_par_image": 28.8,
+    "map50_autres": 0.7133616222789476
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.07,
+     0.09,
+     0.07,
+     0.07,
+     0.07,
+     0.07
+    ],
+    "rappel_rare": 0.94,
+    "rappel_rare_bon_type": 0.9314285714285714,
+    "ap50_rare": 0.8059611556023552,
+    "fausses_rare": 286,
+    "cout_par_defaut_rare": 10.17142857142857,
+    "cout_par_image": 28.916666666666668,
+    "map50_autres": 0.7133616222789476
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.8771428571428571,
+    "rappel_rare_bon_type": 0.8514285714285714,
+    "ap50_rare": 0.6254383133748596,
+    "fausses_rare": 311,
+    "cout_par_defaut_rare": 16.985714285714284,
+    "cout_par_image": 30.55,
+    "map50_autres": 0.7063462563554683
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.8771428571428571,
+    "rappel_rare_bon_type": 0.8514285714285714,
+    "ap50_rare": 0.6254383133748596,
+    "fausses_rare": 311,
+    "cout_par_defaut_rare": 16.985714285714284,
+    "cout_par_image": 30.55,
+    "map50_autres": 0.7063462563554683
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.7971428571428572,
+    "rappel_rare_bon_type": 0.7771428571428571,
+    "ap50_rare": 0.537189093270446,
+    "fausses_rare": 256,
+    "cout_par_defaut_rare": 24.142857142857142,
+    "cout_par_image": 35.24166666666667,
+    "map50_autres": 0.7278275342796303
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.01,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.8485714285714285,
+    "rappel_rare_bon_type": 0.8285714285714286,
+    "ap50_rare": 0.537189093270446,
+    "fausses_rare": 662,
+    "cout_par_defaut_rare": 24.8,
+    "cout_par_image": 35.475,
+    "map50_autres": 0.7278275342796303
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.07,
+     0.07,
+     0.07,
+     0.07,
+     0.07,
+     0.07
+    ],
+    "rappel_rare": 0.8228571428571428,
+    "rappel_rare_bon_type": 0.8028571428571428,
+    "ap50_rare": 0.5924037823022281,
+    "fausses_rare": 306,
+    "cout_par_defaut_rare": 22.285714285714285,
+    "cout_par_image": 34.325,
+    "map50_autres": 0.7340373587795787
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.07,
+     0.03,
+     0.07,
+     0.07,
+     0.07,
+     0.07
+    ],
+    "rappel_rare": 0.8542857142857143,
+    "rappel_rare_bon_type": 0.8342857142857143,
+    "ap50_rare": 0.5924037823022281,
+    "fausses_rare": 494,
+    "cout_par_defaut_rare": 21.82857142857143,
+    "cout_par_image": 34.05833333333333,
+    "map50_autres": 0.7340373587795787
+   },
+   {
+    "famille": "référence",
+    "solution": "toutes les images",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.6571428571428571,
+    "rappel_rare_bon_type": 0.6428571428571429,
+    "ap50_rare": 0.22377094298259004,
+    "fausses_rare": 493,
+    "cout_par_defaut_rare": 41.47142857142857,
+    "cout_par_image": 89.76666666666667,
+    "map50_autres": 0.2705477122024985
+   },
+   {
+    "famille": "référence",
+    "solution": "toutes les images",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.325,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.64,
+    "rappel_rare_bon_type": 0.6257142857142857,
+    "ap50_rare": 0.22377094298259004,
+    "fausses_rare": 263,
+    "cout_par_defaut_rare": 39.9,
+    "cout_par_image": 88.85,
+    "map50_autres": 0.2705477122024985
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.6428571428571429,
+    "rappel_rare_bon_type": 0.6057142857142858,
+    "ap50_rare": 0.22257113806405984,
+    "fausses_rare": 508,
+    "cout_par_defaut_rare": 43.34285714285714,
+    "cout_par_image": 90.925,
+    "map50_autres": 0.2678047729463321
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.275,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.6342857142857142,
+    "rappel_rare_bon_type": 0.5971428571428572,
+    "ap50_rare": 0.22257113806405984,
+    "fausses_rare": 207,
+    "cout_par_defaut_rare": 39.9,
+    "cout_par_image": 88.91666666666667,
+    "map50_autres": 0.2678047729463321
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rappel_rare": 0.6571428571428571,
+    "rappel_rare_bon_type": 0.6228571428571429,
+    "ap50_rare": 0.2285626367758511,
+    "fausses_rare": 600,
+    "cout_par_defaut_rare": 43.2,
+    "cout_par_image": 90.375,
+    "map50_autres": 0.26078407079360205
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.03,
+     0.25,
+     0.03,
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rappel_rare": 0.6571428571428571,
+    "rappel_rare_bon_type": 0.6228571428571429,
+    "ap50_rare": 0.2285626367758511,
+    "fausses_rare": 412,
+    "cout_par_defaut_rare": 40.51428571428571,
+    "cout_par_image": 88.95833333333333,
+    "map50_autres": 0.26078407079360205
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 0,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.6428571428571429,
+    "rappel_rare_bon_type": 0.6057142857142858,
+    "ap50_rare": 0.22286541571464102,
+    "fausses_rare": 508,
+    "cout_par_defaut_rare": 43.34285714285714,
+    "cout_par_image": 90.91666666666667,
+    "map50_autres": 0.2647140362762708
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 0,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.25,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.6428571428571429,
+    "rappel_rare_bon_type": 0.6057142857142858,
+    "ap50_rare": 0.22286541571464102,
+    "fausses_rare": 334,
+    "cout_par_defaut_rare": 40.857142857142854,
+    "cout_par_image": 89.46666666666667,
+    "map50_autres": 0.2647140362762708
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.54,
+    "rappel_rare_bon_type": 0.5114285714285715,
+    "ap50_rare": 0.12059774823907353,
+    "fausses_rare": 265,
+    "cout_par_defaut_rare": 50.07142857142857,
+    "cout_par_image": 94.84166666666667,
+    "map50_autres": 0.26635040515807396
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.225,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.54,
+    "rappel_rare_bon_type": 0.5114285714285715,
+    "ap50_rare": 0.12059774823907353,
+    "fausses_rare": 213,
+    "cout_par_defaut_rare": 49.32857142857143,
+    "cout_par_image": 94.40833333333333,
+    "map50_autres": 0.26635040515807396
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.5542857142857143,
+    "rappel_rare_bon_type": 0.52,
+    "ap50_rare": 0.119734811403648,
+    "fausses_rare": 274,
+    "cout_par_defaut_rare": 48.82857142857143,
+    "cout_par_image": 93.85,
+    "map50_autres": 0.26963356669507255
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.05,
+     0.15,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rappel_rare": 0.5542857142857143,
+    "rappel_rare_bon_type": 0.52,
+    "ap50_rare": 0.119734811403648,
+    "fausses_rare": 261,
+    "cout_par_defaut_rare": 48.642857142857146,
+    "cout_par_image": 93.89166666666667,
+    "map50_autres": 0.26963356669507255
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 1,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.5485714285714286,
+    "rappel_rare_bon_type": 0.5257142857142857,
+    "ap50_rare": 0.12319135635949602,
+    "fausses_rare": 263,
+    "cout_par_defaut_rare": 49.128571428571426,
+    "cout_par_image": 94.275,
+    "map50_autres": 0.26528448689294537
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 1,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.06,
+     0.225,
+     0.06,
+     0.06,
+     0.06,
+     0.06
+    ],
+    "rappel_rare": 0.5485714285714286,
+    "rappel_rare_bon_type": 0.5257142857142857,
+    "ap50_rare": 0.12319135635949602,
+    "fausses_rare": 216,
+    "cout_par_defaut_rare": 48.457142857142856,
+    "cout_par_image": 93.88333333333334,
+    "map50_autres": 0.26528448689294537
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.4828571428571429,
+    "rappel_rare_bon_type": 0.4657142857142857,
+    "ap50_rare": 0.12561897767170088,
+    "fausses_rare": 230,
+    "cout_par_defaut_rare": 55.17142857142857,
+    "cout_par_image": 97.35,
+    "map50_autres": 0.2695377746510041
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.325,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.4742857142857143,
+    "rappel_rare_bon_type": 0.45714285714285713,
+    "ap50_rare": 0.12561897767170088,
+    "fausses_rare": 163,
+    "cout_par_defaut_rare": 55.07142857142857,
+    "cout_par_image": 97.29166666666667,
+    "map50_autres": 0.2695377746510041
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.49142857142857144,
+    "rappel_rare_bon_type": 0.4514285714285714,
+    "ap50_rare": 0.1218204864007629,
+    "fausses_rare": 220,
+    "cout_par_defaut_rare": 54.4,
+    "cout_par_image": 96.925,
+    "map50_autres": 0.268643386922666
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.325,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.4828571428571429,
+    "rappel_rare_bon_type": 0.44285714285714284,
+    "ap50_rare": 0.1218204864007629,
+    "fausses_rare": 153,
+    "cout_par_defaut_rare": 54.3,
+    "cout_par_image": 96.86666666666666,
+    "map50_autres": 0.268643386922666
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 2,
+    "seuil_mode": "commun",
+    "seuil": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.4828571428571429,
+    "rappel_rare_bon_type": 0.4657142857142857,
+    "ap50_rare": 0.12519473119650107,
+    "fausses_rare": 230,
+    "cout_par_defaut_rare": 55.17142857142857,
+    "cout_par_image": 97.35,
+    "map50_autres": 0.2670265456114808
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "tirage": 2,
+    "seuil_mode": "propre au défaut rare",
+    "seuil": [
+     0.04,
+     0.325,
+     0.04,
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rappel_rare": 0.4742857142857143,
+    "rappel_rare_bon_type": 0.45714285714285713,
+    "ap50_rare": 0.12519473119650107,
+    "fausses_rare": 163,
+    "cout_par_defaut_rare": 55.07142857142857,
+    "cout_par_image": 97.29166666666667,
+    "map50_autres": 0.2670265456114808
+   }
+  ],
+  "choix": {
+   "détecteur": [
+    "aucune",
+    "propre au défaut rare"
+   ],
+   "référence": [
+    "pondération",
+    "propre au défaut rare"
+   ]
+  },
+  "moyennes": [
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.9428571428571427,
+    "rappel_rare_bon_type": 0.9333333333333332,
+    "ap50_rare": 0.7972348740581306,
+    "fausses_rare": 338.6666666666667,
+    "cout_par_defaut_rare": 10.647619047619047,
+    "cout_par_image": 27.13611111111111,
+    "map50_autres": 0.7176788681788931,
+    "rappel_rare_ecart": 0.004665694748158445,
+    "rappel_rare_bon_type_ecart": 0.0048562090605645284,
+    "ap50_rare_ecart": 0.007604893937743374,
+    "fausses_rare_ecart": 16.996731711975947,
+    "cout_par_defaut_rare_ecart": 0.47828112493294167,
+    "cout_par_image_ecart": 1.4989553975854706,
+    "map50_autres_ecart": 0.003066441858576411
+   },
+   {
+    "famille": "détecteur",
+    "solution": "toutes les images",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.9199999999999999,
+    "rappel_rare_bon_type": 0.9104761904761904,
+    "ap50_rare": 0.7972348740581306,
+    "fausses_rare": 242.33333333333334,
+    "cout_par_defaut_rare": 11.557142857142857,
+    "cout_par_image": 27.666666666666668,
+    "map50_autres": 0.7176788681788931,
+    "rappel_rare_ecart": 0.014190156595953619,
+    "rappel_rare_bon_type_ecart": 0.014998110236212964,
+    "ap50_rare_ecart": 0.007604893937743374,
+    "fausses_rare_ecart": 30.90127649287144,
+    "cout_par_defaut_rare_ecart": 0.9906364339240141,
+    "cout_par_image_ecart": 1.2266334536566457,
+    "map50_autres_ecart": 0.003066441858576411
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.8628571428571429,
+    "rappel_rare_bon_type": 0.840952380952381,
+    "ap50_rare": 0.6450808095645008,
+    "fausses_rare": 360.0,
+    "cout_par_defaut_rare": 19.076190476190476,
+    "cout_par_image": 31.980555555555554,
+    "map50_autres": 0.7106633491697539,
+    "rappel_rare_ecart": 0.01166423687039609,
+    "rappel_rare_bon_type_ecart": 0.0074990551181064735,
+    "ap50_rare_ecart": 0.02197822719336247,
+    "fausses_rare_ecart": 63.72336044706577,
+    "cout_par_defaut_rare_ecart": 1.4955868565053234,
+    "cout_par_image_ecart": 1.3640953679415198,
+    "map50_autres_ecart": 0.003116175272850094
+   },
+   {
+    "famille": "détecteur",
+    "solution": "aucune",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.8638095238095239,
+    "rappel_rare_bon_type": 0.8419047619047619,
+    "ap50_rare": 0.6450808095645008,
+    "fausses_rare": 383.3333333333333,
+    "cout_par_defaut_rare": 19.314285714285713,
+    "cout_par_image": 32.11944444444445,
+    "map50_autres": 0.7106633491697539,
+    "rappel_rare_ecart": 0.018856180831641232,
+    "rappel_rare_bon_type_ecart": 0.022049213148171883,
+    "ap50_rare_ecart": 0.02197822719336247,
+    "fausses_rare_ecart": 110.16452342847138,
+    "cout_par_defaut_rare_ecart": 1.6711640002244732,
+    "cout_par_image_ecart": 1.4170315434251028,
+    "map50_autres_ecart": 0.003116175272850094
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.8161904761904761,
+    "rappel_rare_bon_type": 0.7857142857142857,
+    "ap50_rare": 0.568411571199657,
+    "fausses_rare": 263.0,
+    "cout_par_defaut_rare": 22.44285714285714,
+    "cout_par_image": 33.63055555555556,
+    "map50_autres": 0.7218727503098407,
+    "rappel_rare_ecart": 0.046325281931486884,
+    "rappel_rare_bon_type_ecart": 0.04589250972631146,
+    "ap50_rare_ecart": 0.025746741663521908,
+    "fausses_rare_ecart": 62.65780079128216,
+    "cout_par_defaut_rare_ecart": 3.7496666518505344,
+    "cout_par_image_ecart": 2.3139005601946536,
+    "map50_autres_ecart": 0.006034971393943933
+   },
+   {
+    "famille": "détecteur",
+    "solution": "surechantillonnage",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.8504761904761905,
+    "rappel_rare_bon_type": 0.82,
+    "ap50_rare": 0.568411571199657,
+    "fausses_rare": 444.3333333333333,
+    "cout_par_defaut_rare": 21.604761904761904,
+    "cout_par_image": 33.09166666666667,
+    "map50_autres": 0.7218727503098407,
+    "rappel_rare_ecart": 0.02336732218359105,
+    "rappel_rare_bon_type_ecart": 0.025233602475222446,
+    "ap50_rare_ecart": 0.025746741663521908,
+    "fausses_rare_ecart": 154.0353494782574,
+    "cout_par_defaut_rare_ecart": 3.1935805792401375,
+    "cout_par_image_ecart": 2.1034803611228776,
+    "map50_autres_ecart": 0.006034971393943933
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.859047619047619,
+    "rappel_rare_bon_type": 0.8361904761904762,
+    "ap50_rare": 0.6076114409082713,
+    "fausses_rare": 396.0,
+    "cout_par_defaut_rare": 19.98095238095238,
+    "cout_par_image": 32.31388888888889,
+    "map50_autres": 0.7239542396303899,
+    "rappel_rare_ecart": 0.029168367297359138,
+    "rappel_rare_bon_type_ecart": 0.029354352395090398,
+    "ap50_rare_ecart": 0.01925816161671474,
+    "fausses_rare_ecart": 95.37295214053091,
+    "cout_par_defaut_rare_ecart": 1.6829409524499388,
+    "cout_par_image_ecart": 1.495445761200105,
+    "map50_autres_ecart": 0.007150682659100265
+   },
+   {
+    "famille": "détecteur",
+    "solution": "copier-coller",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.8838095238095237,
+    "rappel_rare_bon_type": 0.8609523809523809,
+    "ap50_rare": 0.6076114409082713,
+    "fausses_rare": 592.3333333333334,
+    "cout_par_defaut_rare": 20.309523809523807,
+    "cout_par_image": 32.455555555555556,
+    "map50_autres": 0.7239542396303899,
+    "rappel_rare_ecart": 0.021167724543707456,
+    "rappel_rare_bon_type_ecart": 0.018856180831641284,
+    "ap50_rare_ecart": 0.01925816161671474,
+    "fausses_rare_ecart": 115.85719178751438,
+    "cout_par_defaut_rare_ecart": 1.4736845088912462,
+    "cout_par_image_ecart": 1.1475887227326722,
+    "map50_autres_ecart": 0.007150682659100265
+   },
+   {
+    "famille": "référence",
+    "solution": "toutes les images",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.6571428571428571,
+    "rappel_rare_bon_type": 0.6428571428571429,
+    "ap50_rare": 0.22377094298259004,
+    "fausses_rare": 493.0,
+    "cout_par_defaut_rare": 41.47142857142857,
+    "cout_par_image": 89.76666666666667,
+    "map50_autres": 0.2705477122024985,
+    "rappel_rare_ecart": 0.0,
+    "rappel_rare_bon_type_ecart": 0.0,
+    "ap50_rare_ecart": 0.0,
+    "fausses_rare_ecart": 0.0,
+    "cout_par_defaut_rare_ecart": 0.0,
+    "cout_par_image_ecart": 0.0,
+    "map50_autres_ecart": 0.0
+   },
+   {
+    "famille": "référence",
+    "solution": "toutes les images",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.64,
+    "rappel_rare_bon_type": 0.6257142857142857,
+    "ap50_rare": 0.22377094298259004,
+    "fausses_rare": 263.0,
+    "cout_par_defaut_rare": 39.9,
+    "cout_par_image": 88.85,
+    "map50_autres": 0.2705477122024985,
+    "rappel_rare_ecart": 0.0,
+    "rappel_rare_bon_type_ecart": 0.0,
+    "ap50_rare_ecart": 0.0,
+    "fausses_rare_ecart": 0.0,
+    "cout_par_defaut_rare_ecart": 0.0,
+    "cout_par_image_ecart": 0.0,
+    "map50_autres_ecart": 0.0
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.5552380952380952,
+    "rappel_rare_bon_type": 0.5276190476190477,
+    "ap50_rare": 0.15626262132494476,
+    "fausses_rare": 334.3333333333333,
+    "cout_par_defaut_rare": 49.52857142857143,
+    "cout_par_image": 94.37222222222222,
+    "map50_autres": 0.26789765091847006,
+    "rappel_rare_ecart": 0.06620246551231532,
+    "rappel_rare_bon_type_ecart": 0.058290071421330907,
+    "ap50_rare_ecart": 0.04693199143697115,
+    "fausses_rare_ecart": 123.62937443108827,
+    "cout_par_defaut_rare_ecart": 4.844226523630465,
+    "cout_par_image_ecart": 2.643916263779271,
+    "map50_autres_ecart": 0.001302894421252613
+   },
+   {
+    "famille": "référence",
+    "solution": "aucune",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.5495238095238095,
+    "rappel_rare_bon_type": 0.5219047619047619,
+    "ap50_rare": 0.15626262132494476,
+    "fausses_rare": 194.33333333333334,
+    "cout_par_defaut_rare": 48.1,
+    "cout_par_image": 93.53888888888889,
+    "map50_autres": 0.26789765091847006,
+    "rappel_rare_ecart": 0.06566595876547883,
+    "rappel_rare_bon_type_ecart": 0.057632820077742,
+    "ap50_rare_ecart": 0.04693199143697115,
+    "fausses_rare_ecart": 22.29100466306732,
+    "cout_par_defaut_rare_ecart": 6.254337270556934,
+    "cout_par_image_ecart": 3.473912921714405,
+    "map50_autres_ecart": 0.001302894421252613
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.5676190476190476,
+    "rappel_rare_bon_type": 0.5314285714285715,
+    "ap50_rare": 0.15670597819342066,
+    "fausses_rare": 364.6666666666667,
+    "cout_par_defaut_rare": 48.80952380952382,
+    "cout_par_image": 93.71666666666665,
+    "map50_autres": 0.2663536748037802,
+    "rappel_rare_ecart": 0.06830636600777565,
+    "rappel_rare_bon_type_ecart": 0.0704504457482169,
+    "ap50_rare_ecart": 0.05081746449809276,
+    "fausses_rare_ecart": 167.85972980107195,
+    "cout_par_defaut_rare_ecart": 4.572400690289768,
+    "cout_par_image_ecart": 2.675687865868429,
+    "map50_autres_ecart": 0.003958996557888973
+   },
+   {
+    "famille": "référence",
+    "solution": "pondération",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.5647619047619047,
+    "rappel_rare_bon_type": 0.5285714285714286,
+    "ap50_rare": 0.15670597819342066,
+    "fausses_rare": 275.3333333333333,
+    "cout_par_defaut_rare": 47.819047619047616,
+    "cout_par_image": 93.23888888888888,
+    "map50_autres": 0.2663536748037802,
+    "rappel_rare_ecart": 0.0715364265074816,
+    "rappel_rare_bon_type_ecart": 0.07373421657465111,
+    "ap50_rare_ecart": 0.05081746449809276,
+    "fausses_rare_ecart": 106.22094373940052,
+    "cout_par_defaut_rare_ecart": 5.658060691937724,
+    "cout_par_image_ecart": 3.2613926624626832,
+    "map50_autres_ecart": 0.003958996557888973
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "seuil_mode": "commun",
+    "rappel_rare": 0.5580952380952381,
+    "rappel_rare_bon_type": 0.5323809523809524,
+    "ap50_rare": 0.15708383442354604,
+    "fausses_rare": 333.6666666666667,
+    "cout_par_defaut_rare": 49.214285714285715,
+    "cout_par_image": 94.18055555555554,
+    "map50_autres": 0.265675022926899,
+    "rappel_rare_ecart": 0.06566595876547887,
+    "rappel_rare_bon_type_ecart": 0.05734883511361754,
+    "ap50_rare_ecart": 0.0465217920660278,
+    "fausses_rare_ecart": 124.0062722428005,
+    "cout_par_defaut_rare_ecart": 4.829374404915935,
+    "cout_par_image_ecart": 2.6272462464539084,
+    "map50_autres_ecart": 0.0009836373490673992
+   },
+   {
+    "famille": "référence",
+    "solution": "surechantillonnage",
+    "seuil_mode": "propre au défaut rare",
+    "rappel_rare": 0.5552380952380953,
+    "rappel_rare_bon_type": 0.5295238095238095,
+    "ap50_rare": 0.15708383442354604,
+    "fausses_rare": 237.66666666666666,
+    "cout_par_defaut_rare": 48.12857142857143,
+    "cout_par_image": 93.54722222222223,
+    "map50_autres": 0.265675022926899,
+    "rappel_rare_ecart": 0.06898026271326409,
+    "rappel_rare_bon_type_ecart": 0.060713818859082794,
+    "ap50_rare_ecart": 0.0465217920660278,
+    "fausses_rare_ecart": 71.4718281718204,
+    "cout_par_defaut_rare_ecart": 5.807607021805788,
+    "cout_par_image_ecart": 3.203371584155177,
+    "map50_autres_ecart": 0.0009836373490673992
+   }
+  ]
+ },
+ "pompes": {
+  "Carte de contrôle": {
+   "cout": 106476.50476411806,
+   "manquees": 5,
+   "fausses": 14,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 48.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       618,
+       916
+      ],
+      [
+       1020,
+       1143
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       486,
+       1147
+      ]
+     ],
+     "part_alerte": 0.5057471264367817,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 10.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       583,
+       943
+      ],
+      [
+       1005,
+       1145
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 173,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": 95.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       662,
+       1140
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       461,
+       1139
+      ]
+     ],
+     "part_alerte": 0.6411764705882353,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 73.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       639,
+       1139
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 170,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 92.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       657,
+       1138
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 169,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": 2.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       576,
+       1149
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       460,
+       1128
+      ]
+     ],
+     "part_alerte": 0.6363636363636364,
+     "normal_s": 165,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": 93.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       548,
+       551
+      ],
+      [
+       651,
+       994
+      ]
+     ],
+     "part_alerte": 0.018292682926829267,
+     "normal_s": 164,
+     "cout": 200.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": 118.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       670,
+       1047
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 52.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       620,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       535,
+       744
+      ]
+     ],
+     "part_alerte": 0.14012738853503184,
+     "normal_s": 157,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 33.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       135,
+       337
+      ],
+      [
+       477,
+       779
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 60.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       625,
+       815
+      ],
+      [
+       1027,
+       1136
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 77.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       869,
+       1082
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 396,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 9,
+     "manquee": false,
+     "episodes": [
+      [
+       534,
+       588
+      ],
+      [
+       1184,
+       1242
+      ],
+      [
+       1431,
+       1465
+      ],
+      [
+       2874,
+       3053
+      ],
+      [
+       3454,
+       3485
+      ],
+      [
+       3547,
+       3558
+      ],
+      [
+       3672,
+       3738
+      ],
+      [
+       4003,
+       4092
+      ],
+      [
+       4334,
+       4603
+      ]
+     ],
+     "part_alerte": 0.18382523820590285,
+     "normal_s": 4303,
+     "cout": 5476.504764118057,
+     "capteur": null
+    }
+   ],
+   "ap": 0.6944415510583795,
+   "f1": 0.7206333357107196,
+   "far": 0.5192709322194797,
+   "mar": 0.18960538979788258
+  },
+  "Isolation Forest": {
+   "cout": 153790.1928886823,
+   "manquees": 7,
+   "fausses": 32,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 13.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       584,
+       592
+      ],
+      [
+       729,
+       765
+      ],
+      [
+       832,
+       1081
+      ],
+      [
+       1143,
+       1143
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": 20.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       593,
+       594
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 86.0,
+     "fausses": 2,
+     "manquee": false,
+     "episodes": [
+      [
+       465,
+       468
+      ],
+      [
+       567,
+       567
+      ],
+      [
+       655,
+       709
+      ],
+      [
+       999,
+       1145
+      ]
+     ],
+     "part_alerte": 0.017341040462427744,
+     "normal_s": 173,
+     "cout": 400.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": 280.0,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       481,
+       481
+      ],
+      [
+       836,
+       836
+      ],
+      [
+       901,
+       967
+      ],
+      [
+       1067,
+       1067
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 32.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       458,
+       462
+      ],
+      [
+       600,
+       751
+      ],
+      [
+       819,
+       830
+      ],
+      [
+       918,
+       1090
+      ]
+     ],
+     "part_alerte": 0.023529411764705882,
+     "normal_s": 170,
+     "cout": 200.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 44.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       428,
+       437
+      ],
+      [
+       611,
+       615
+      ],
+      [
+       867,
+       867
+      ],
+      [
+       942,
+       1008
+      ]
+     ],
+     "part_alerte": 0.05325443786982249,
+     "normal_s": 169,
+     "cout": 200.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": 121.0,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       530,
+       554
+      ],
+      [
+       690,
+       690
+      ],
+      [
+       1026,
+       1026
+      ]
+     ],
+     "part_alerte": 0.13793103448275862,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": 62.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       623,
+       629
+      ],
+      [
+       806,
+       881
+      ],
+      [
+       943,
+       1017
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 165,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 164,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": null,
+     "fausses": 2,
+     "manquee": true,
+     "episodes": [
+      [
+       444,
+       446
+      ],
+      [
+       516,
+       1047
+      ]
+     ],
+     "part_alerte": 0.32142857142857145,
+     "normal_s": 168,
+     "cout": 20400.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": 5.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       500,
+       523
+      ],
+      [
+       749,
+       767
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 79.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       646,
+       674
+      ],
+      [
+       888,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       503,
+       744
+      ]
+     ],
+     "part_alerte": 0.34394904458598724,
+     "normal_s": 157,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 8.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       111,
+       288
+      ],
+      [
+       490,
+       748
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 76.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       640,
+       641
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 396,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 23,
+     "manquee": false,
+     "episodes": [
+      [
+       497,
+       634
+      ],
+      [
+       705,
+       840
+      ],
+      [
+       924,
+       927
+      ],
+      [
+       1202,
+       1377
+      ],
+      [
+       1439,
+       1458
+      ],
+      [
+       1542,
+       1565
+      ],
+      [
+       1637,
+       1722
+      ],
+      [
+       1903,
+       1924
+      ],
+      [
+       2087,
+       2087
+      ],
+      [
+       2148,
+       2202
+      ],
+      [
+       2299,
+       2299
+      ],
+      [
+       2422,
+       2426
+      ],
+      [
+       2536,
+       2537
+      ],
+      [
+       2741,
+       2974
+      ],
+      [
+       3044,
+       3044
+      ],
+      [
+       3127,
+       3141
+      ],
+      [
+       3229,
+       3575
+      ],
+      [
+       3644,
+       3697
+      ],
+      [
+       3770,
+       3941
+      ],
+      [
+       4060,
+       4063
+      ],
+      [
+       4198,
+       4202
+      ],
+      [
+       4460,
+       4541
+      ],
+      [
+       4674,
+       4702
+      ]
+     ],
+     "part_alerte": 0.3695096444341157,
+     "normal_s": 4303,
+     "cout": 11990.192888682315,
+     "capteur": null
+    }
+   ],
+   "ap": 0.5823638767634857,
+   "f1": 0.1428367783321454,
+   "far": 0.05316119232959939,
+   "mar": 0.9196342637151107
+  },
+  "AE convolutif": {
+   "cout": 111669.06809202881,
+   "manquees": 5,
+   "fausses": 20,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 12.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       583,
+       906
+      ],
+      [
+       983,
+       1143
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": 47.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       619,
+       1147
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 33.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       605,
+       1145
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 173,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": 64.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       633,
+       1140
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       442,
+       1139
+      ]
+     ],
+     "part_alerte": 0.7529411764705882,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 37.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       605,
+       1139
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 170,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 55.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       621,
+       1138
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 169,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       557,
+       1149
+      ]
+     ],
+     "part_alerte": 0.09770114942528736,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": 65.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       455,
+       557
+      ],
+      [
+       626,
+       927
+      ],
+      [
+       1010,
+       1071
+      ]
+     ],
+     "part_alerte": 0.6181818181818182,
+     "normal_s": 165,
+     "cout": 200.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": 58.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       618,
+       994
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 164,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": 81.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       644,
+       1047
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 22.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       592,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       555,
+       744
+      ]
+     ],
+     "part_alerte": 0.012738853503184714,
+     "normal_s": 157,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 4.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       108,
+       779
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 22.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       589,
+       827
+      ],
+      [
+       998,
+       1136
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       697,
+       1190
+      ]
+     ],
+     "part_alerte": 0.25,
+     "normal_s": 396,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 15,
+     "manquee": false,
+     "episodes": [
+      [
+       532,
+       538
+      ],
+      [
+       661,
+       708
+      ],
+      [
+       929,
+       945
+      ],
+      [
+       1400,
+       1458
+      ],
+      [
+       1556,
+       1744
+      ],
+      [
+       1923,
+       1993
+      ],
+      [
+       2165,
+       2231
+      ],
+      [
+       2379,
+       2397
+      ],
+      [
+       2764,
+       3067
+      ],
+      [
+       3164,
+       3182
+      ],
+      [
+       3269,
+       3580
+      ],
+      [
+       3708,
+       3839
+      ],
+      [
+       3949,
+       4063
+      ],
+      [
+       4296,
+       4595
+      ],
+      [
+       4697,
+       4702
+      ]
+     ],
+     "part_alerte": 0.38345340460144084,
+     "normal_s": 4303,
+     "cout": 10669.068092028818,
+     "capteur": null
+    }
+   ],
+   "ap": 0.712062785513101,
+   "f1": 0.755466628555095,
+   "far": 0.4697171065122461,
+   "mar": 0.15206929740134745
+  },
+  "AE LSTM": {
+   "cout": 112356.82082268185,
+   "manquees": 5,
+   "fausses": 19,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 11.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       582,
+       1143
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       482,
+       1147
+      ]
+     ],
+     "part_alerte": 0.5287356321839081,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 27.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       599,
+       929
+      ],
+      [
+       1007,
+       1145
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 173,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": 62.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       631,
+       1140
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       434,
+       1139
+      ]
+     ],
+     "part_alerte": 0.8,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 45.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       613,
+       1139
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 170,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 65.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       631,
+       1138
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 169,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       547,
+       1149
+      ]
+     ],
+     "part_alerte": 0.15517241379310345,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       446,
+       1128
+      ]
+     ],
+     "part_alerte": 0.7212121212121212,
+     "normal_s": 165,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": 65.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       625,
+       994
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 164,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": 80.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       643,
+       1047
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": 12.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       504,
+       542
+      ],
+      [
+       763,
+       776
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 20.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       590,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       533,
+       744
+      ]
+     ],
+     "part_alerte": 0.15286624203821655,
+     "normal_s": 157,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 4.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       108,
+       305
+      ],
+      [
+       451,
+       779
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 25.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       592,
+       693
+      ],
+      [
+       1016,
+       1022
+      ],
+      [
+       1115,
+       1136
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 57.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       850,
+       1045
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 396,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 14,
+     "manquee": false,
+     "episodes": [
+      [
+       515,
+       660
+      ],
+      [
+       1226,
+       1237
+      ],
+      [
+       1377,
+       1570
+      ],
+      [
+       1924,
+       1964
+      ],
+      [
+       2159,
+       2210
+      ],
+      [
+       2295,
+       2300
+      ],
+      [
+       2397,
+       2512
+      ],
+      [
+       2771,
+       3069
+      ],
+      [
+       3142,
+       3162
+      ],
+      [
+       3239,
+       3558
+      ],
+      [
+       3650,
+       3816
+      ],
+      [
+       3954,
+       4100
+      ],
+      [
+       4296,
+       4622
+      ],
+      [
+       4696,
+       4702
+      ]
+     ],
+     "part_alerte": 0.4278410411340925,
+     "normal_s": 4303,
+     "cout": 11356.82082268185,
+     "capteur": null
+    }
+   ],
+   "ap": 0.6746591811273219,
+   "f1": 0.7205495469161064,
+   "far": 0.4784507309663945,
+   "mar": 0.20917548925248636
+  },
+  "ACP, calibration fixe": {
+   "cout": 81386.4745526377,
+   "manquees": 3,
+   "fausses": 10,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 38.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       608,
+       1019
+      ],
+      [
+       1107,
+       1124
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": 74.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       644,
+       1002
+      ],
+      [
+       1108,
+       1147
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 93.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       662,
+       967
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 173,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": 102.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       669,
+       933
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       458,
+       1052
+      ]
+     ],
+     "part_alerte": 0.6588235294117647,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 63.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       630,
+       960
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 170,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 87.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       652,
+       960
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 169,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": 11.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       584,
+       956
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": 81.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       472,
+       473
+      ],
+      [
+       641,
+       951
+      ]
+     ],
+     "part_alerte": 0.006060606060606061,
+     "normal_s": 165,
+     "cout": 200.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": 84.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       643,
+       943
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 164,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": 113.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       668,
+       951
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 42.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       611,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "température eau"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       534,
+       744
+      ]
+     ],
+     "part_alerte": 0.1464968152866242,
+     "normal_s": 157,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 32.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       134,
+       779
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 45.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       611,
+       1003
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 98.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       889,
+       1181
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 396,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 7,
+     "manquee": false,
+     "episodes": [
+      [
+       531,
+       4702
+      ]
+     ],
+     "part_alerte": 0.9693237276318847,
+     "normal_s": 4303,
+     "cout": 20786.474552637694,
+     "capteur": null
+    }
+   ],
+   "ap": 0.8977258954339065,
+   "f1": 0.8424873737373737,
+   "far": 0.20884754129485475,
+   "mar": 0.14372794353545076
+  },
+  "ACP, calibration glissante": {
+   "cout": 95758.4011155008,
+   "manquees": 4,
+   "fausses": 14,
+   "details": [
+    {
+     "nom": "valve1/8",
+     "panne": "vanne d'entrée fermée",
+     "delai": 14.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       585,
+       901
+      ],
+      [
+       983,
+       1143
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/9",
+     "panne": "vanne d'entrée fermée",
+     "delai": 50.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       622,
+       1147
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 174,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/10",
+     "panne": "vanne d'entrée fermée",
+     "delai": 66.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       548,
+       552
+      ],
+      [
+       636,
+       1145
+      ]
+     ],
+     "part_alerte": 0.023121387283236993,
+     "normal_s": 173,
+     "cout": 200.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/11",
+     "panne": "vanne d'entrée fermée",
+     "delai": 71.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       639,
+       907
+      ],
+      [
+       979,
+       1140
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 172,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/12",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       441,
+       1139
+      ]
+     ],
+     "part_alerte": 0.7588235294117647,
+     "normal_s": 170,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve1/13",
+     "panne": "vanne d'entrée fermée",
+     "delai": 38.0,
+     "fausses": 1,
+     "manquee": false,
+     "episodes": [
+      [
+       470,
+       473
+      ],
+      [
+       606,
+       1139
+      ]
+     ],
+     "part_alerte": 0.01764705882352941,
+     "normal_s": 170,
+     "cout": 200.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve1/14",
+     "panne": "vanne d'entrée fermée",
+     "delai": 56.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       622,
+       1138
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 169,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "valve1/15",
+     "panne": "vanne d'entrée fermée",
+     "delai": null,
+     "fausses": 1,
+     "manquee": true,
+     "episodes": [
+      [
+       560,
+       1149
+      ]
+     ],
+     "part_alerte": 0.08045977011494253,
+     "normal_s": 174,
+     "cout": 20200.0,
+     "capteur": null
+    },
+    {
+     "nom": "valve2/2",
+     "panne": "vanne de sortie fermée",
+     "delai": 62.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       623,
+       1128
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 165,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "valve2/3",
+     "panne": "vanne de sortie fermée",
+     "delai": 58.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       618,
+       994
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 164,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/12",
+     "panne": "vidange du réservoir",
+     "delai": 80.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       643,
+       1047
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/13",
+     "panne": "cavitation",
+     "delai": null,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [],
+     "part_alerte": 0.0,
+     "normal_s": 95,
+     "cout": 20000.0,
+     "capteur": null
+    },
+    {
+     "nom": "other/14",
+     "panne": "eau chaude",
+     "delai": 18.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       588,
+       904
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 171,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/1",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 33.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       588,
+       744
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 157,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/2",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 5.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       109,
+       329
+      ],
+      [
+       452,
+       779
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 4,
+     "cout": 0.0,
+     "capteur": "température moteur"
+    },
+    {
+     "nom": "other/3",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 22.0,
+     "fausses": 0,
+     "manquee": false,
+     "episodes": [
+      [
+       589,
+       858
+      ],
+      [
+       989,
+       1136
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 168,
+     "cout": 0.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "other/4",
+     "panne": "fuite ou ajout d'eau",
+     "delai": 149.0,
+     "fausses": 0,
+     "manquee": true,
+     "episodes": [
+      [
+       937,
+       947
+      ]
+     ],
+     "part_alerte": 0.0,
+     "normal_s": 396,
+     "cout": 20000.0,
+     "capteur": "débit"
+    },
+    {
+     "nom": "normal/2",
+     "panne": "aucune",
+     "delai": null,
+     "fausses": 10,
+     "manquee": false,
+     "episodes": [
+      [
+       505,
+       840
+      ],
+      [
+       1189,
+       1562
+      ],
+      [
+       1664,
+       1678
+      ],
+      [
+       2097,
+       2224
+      ],
+      [
+       2289,
+       2530
+      ],
+      [
+       2764,
+       2766
+      ],
+      [
+       2841,
+       3151
+      ],
+      [
+       3236,
+       3558
+      ],
+      [
+       3638,
+       4702
+      ]
+     ],
+     "part_alerte": 0.6479200557750406,
+     "normal_s": 4303,
+     "cout": 14958.401115500812,
+     "capteur": null
+    }
+   ],
+   "ap": 0.6968387996275502,
+   "f1": 0.7019129386955867,
+   "far": 0.4526295804063034,
+   "mar": 0.2524863650946423
+  }
+ }
+}

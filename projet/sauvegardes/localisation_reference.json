@@ -1,0 +1,346 @@
+{
+ "complet": [
+  {
+   "cout_train": 129.9375,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 30,
+    "lissage": 1,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 109.8125,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 3,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 100
+   }
+  },
+  {
+   "cout_train": 70.78125,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 8,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 45.78125,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     31,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 81.625,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 2.0,
+    "fermeture": [
+     25,
+     25
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 46.1875,
+   "reglage": {
+    "sens": "clair",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  }
+ ],
+ "rare_0": [
+  {
+   "cout_train": 129.40251572327045,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 30,
+    "lissage": 1,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 107.66666666666667,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 100
+   }
+  },
+  {
+   "cout_train": 53.645833333333336,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 8,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 44.778481012658226,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     31,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 81.625,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 2.0,
+    "fermeture": [
+     25,
+     25
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 27.904411764705884,
+   "reglage": {
+    "sens": "clair",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  }
+ ],
+ "rare_1": [
+  {
+   "cout_train": 129.40251572327045,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 30,
+    "lissage": 1,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 80.66666666666667,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 1.5,
+    "fermeture": [
+     31,
+     9
+    ],
+    "aire": 100
+   }
+  },
+  {
+   "cout_train": 53.645833333333336,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 8,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 44.778481012658226,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     31,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 81.625,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 2.0,
+    "fermeture": [
+     25,
+     25
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 27.904411764705884,
+   "reglage": {
+    "sens": "clair",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  }
+ ],
+ "rare_2": [
+  {
+   "cout_train": 129.40251572327045,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 30,
+    "lissage": 1,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 112.66666666666667,
+   "reglage": {
+    "sens": "deux",
+    "flou": 12,
+    "lissage": 3,
+    "k": 1.0,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 100
+   }
+  },
+  {
+   "cout_train": 53.645833333333336,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 8,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 44.778481012658226,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     31,
+     9
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 81.625,
+   "reglage": {
+    "sens": "sombre",
+    "flou": 12,
+    "lissage": 1,
+    "k": 2.0,
+    "fermeture": [
+     25,
+     25
+    ],
+    "aire": 400
+   }
+  },
+  {
+   "cout_train": 27.904411764705884,
+   "reglage": {
+    "sens": "clair",
+    "flou": 12,
+    "lissage": 3,
+    "k": 0.7,
+    "fermeture": [
+     9,
+     9
+    ],
+    "aire": 400
+   }
+  }
+ ]
+}
