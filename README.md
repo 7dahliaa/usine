@@ -51,4 +51,3 @@ Un nouvel entraînement ne redonne pas exactement les mêmes poids : les chiffre
 
 Le code est décrit fichier par fichier dans [`projet/README.md`](projet/README.md).
 
-## Usage des outils d'IA
