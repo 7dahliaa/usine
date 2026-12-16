@@ -196,4 +196,36 @@ Les pannes franches sont bien vues, mais les fausses alarmes rendent le système
 - Les coûts sont des hypothèses. Un autre rapport entre défaut manqué et fausse alerte changerait les seuils.
 - L'annotation des défauts est parfois discutable, surtout pour les craquelures : une partie des « fausses alertes » désigne peut-être de vrais défauts non annotés.
 
+## Annexe : indicateurs usuels, pour le lecteur technique
+
+Cette annexe n'ajoute aucune décision : nos choix reposent sur le coût, qui pèse chaque erreur selon ce qu'elle coûte à l'usine. Elle donne les indicateurs habituels du domaine (matrice de confusion, précision, rappel, F1), calculés sur le même test, pour comparer nos résultats à d'autres travaux et pour voir où se trouvent les erreurs.
+
+### Tôles : où sont les erreurs ?
+
+![Matrices de confusion sur le test. Chaque ligne est un type réel ; la dernière colonne compte les défauts manqués. Le F1 de chaque type est entre parenthèses : un défaut n'y compte que s'il est vu et bien nommé.](resultats/figures/toles_confusion.png){15.5}
+
+Presque toutes les erreurs se trouvent dans la colonne « manqué », très peu hors de la diagonale. Le détecteur ne confond que 5 défauts sur 1 427 avec un autre type ; la référence en confond 17. C'est ce que dit la partie 2 : la difficulté est de **trouver** le défaut, pas de le **nommer**.
+
+| | Précision | Rappel | F1 |
+|---|---|---|---|
+| Référence | 0,41 | 0,67 | 0,51 |
+| Détecteur retenu | 0,49 | 0,94 | 0,65 |
+
+Le F1 du détecteur paraît modeste, à cause de sa précision : une alerte sur deux tombe hors d'un défaut annoté. C'est voulu. Le F1 compte une fausse alerte et un défaut manqué comme aussi graves, alors que nous supposons le second vingt fois plus cher. C'est pourquoi nous ne réglons pas le seuil sur le F1, qui pousserait à réduire les alertes au prix de défauts manqués.
+
+### Pompes : ce que le F1 ne voit pas
+
+Ces indicateurs se calculent seconde par seconde, sur les 17 enregistrements avec panne. La précision moyenne est l'aire sous la courbe précision-rappel ; la dernière colonne donne la part des secondes normales signalées à tort.
+
+| Méthode | Précision moyenne | F1 | Secondes normales en alerte |
+|---|---|---|---|
+| Carte de contrôle | 0,69 | 0,72 | 52 % |
+| Isolation Forest | 0,58 | 0,14 | 5 % |
+| ACP, référence fixe | 0,90 | 0,84 | 21 % |
+| ACP, référence glissante (retenue) | 0,70 | 0,70 | 45 % |
+| Autoencodeur à convolutions | 0,71 | 0,76 | 47 % |
+| Autoencodeur LSTM | 0,68 | 0,72 | 48 % |
+
+Selon le F1, l'ACP à référence fixe serait de loin la meilleure. Or son alarme reste allumée 97 % du temps sur la pompe saine, qui n'entre pas dans ce calcul. Le F1 ne dit pas non plus si l'alerte arrive à temps. C'est pourquoi nous jugeons les pompes panne par panne (alerte en moins de deux minutes, fausses alertes, coût) plutôt que seconde par seconde.
+
 **Usage de l'IA.**

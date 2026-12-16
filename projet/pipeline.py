@@ -74,6 +74,7 @@ def main(refaire, reglages_seulement):
     titre("5. Figures")
     figures.toles(r_toles, t_toles)
     retenu = r_toles["retenu"]
+    figures.confusion(t_toles, retenu)  # annexe du rapport
     figures.exemples(test, predictions[retenu], r_toles["systemes"][retenu]["seuil"], "toles_exemples")
     figures.defauts_rares(t_rares)
     reseau = min((f for f in pompes.RESEAUX), key=lambda f: r_pompes[f]["cout_croise"])

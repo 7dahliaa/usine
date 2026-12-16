@@ -86,6 +86,43 @@ def toles(reglages, resultats):
     _finir(fig, "toles_apprentissage")
 
 
+def f1_par_type(r):
+    """Précision, rappel et F1 de chaque type, déduits de la matrice de confusion et des fausses alertes de `bilan`.
+
+    Un défaut ne compte comme trouvé que s'il est vu ET bien nommé. Une boîte est juste si elle tombe sur un défaut
+    de son type ; elle est fausse si elle ne tombe sur aucun défaut ou sur un défaut d'un autre type."""
+    m = np.array(r["confusion"])[:, :-1]  # sans la colonne « manqué »
+    justes = np.diag(m)
+    precision = justes / np.maximum(1, m.sum(0) + np.array(r["fausses"]))
+    rappel = justes / np.maximum(1, np.array(r["total"]))
+    return precision, rappel, 2 * precision * rappel / np.maximum(1e-9, precision + rappel)
+
+
+def confusion(resultats, retenu):
+    """Annexe : matrices de confusion sur le test, en % de chaque ligne, avec la colonne des défauts manqués.
+
+    Ce n'est pas elle qui guide nos choix (c'est le coût), mais elle montre OÙ se trouvent les erreurs."""
+    reference = "référence (SVM + seuillage)"
+    fig, axes = plt.subplots(1, 2, figsize=(7.8, 3.4))
+    colonnes = NOMS + ["manqué"]
+    for ax, nom, titre in ((axes[0], reference, "Référence (SVM + seuillage)"), (axes[1], retenu, "Détecteur retenu (YOLOv8n)")):
+        m = np.array(resultats[nom]["confusion"], float)
+        pourcent = 100 * m / m.sum(1, keepdims=True)
+        ax.imshow(pourcent, cmap="Blues", vmin=0, vmax=100, aspect="auto")
+        for i in range(m.shape[0]):
+            for j in range(m.shape[1]):
+                if m[i, j]:
+                    ax.text(j, i, f"{m[i, j]:.0f}", ha="center", va="center", fontsize=7,
+                            color="white" if pourcent[i, j] > 55 else ENCRE)
+        f1 = f1_par_type(resultats[nom])[2]
+        ax.set_yticks(range(6), [f"{n}  (F1 {v:.2f})".replace(".", ",") for n, v in zip(NOMS, f1)], fontsize=7.5)
+        ax.set_xticks(range(7), colonnes, rotation=40, ha="right", fontsize=7.5)
+        ax.axvline(5.5, color="white", lw=2)  # sépare la colonne « manqué »
+        ax.grid(False)
+        ax.set(title=titre, xlabel="type proposé par le système", ylabel="type réel" if ax is axes[0] else None)
+    _finir(fig, "toles_confusion")
+
+
 def exemples(test, predictions, seuil, nom):
     """Une tôle par type : en haut une tôle bien traitée, en bas celle qui coûte le plus cher."""
     fig, axes = plt.subplots(2, 6, figsize=(7.6, 3.1))
