@@ -33,7 +33,7 @@ def types(images):
 
 
 def localisation_sauvegardee(cle, train, refaire=False):
-    """Le réglage du seuillage (1 620 essais par type) prend quelques minutes : on le garde dans un fichier."""
+    """Le réglage du seuillage (541 essais par type) prend quelques minutes : on le garde dans un fichier."""
     memoire = json.loads(CHEMIN_LOCALISATION.read_text()) if CHEMIN_LOCALISATION.exists() else {}
     if cle not in memoire or refaire:
         print(f"  réglage de la localisation classique ({cle})", flush=True)
