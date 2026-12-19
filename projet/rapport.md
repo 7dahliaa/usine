@@ -23,6 +23,7 @@ Les montants en euros reposent sur **nos hypothèses**, car l'usine ne nous a pa
 | Défaut vu mais mal nommé | 10 € | L'opérateur corrige, avec un risque de mauvaise orientation |
 | Panne de pompe non signalée en 2 minutes | 20 000 € | Pompe endommagée et arrêt de production |
 | Fausse alerte sur une pompe | 200 € | Deux heures de technicien |
+| Alarme de pompe allumée à tort | 20 000 € × part du temps | Pendant ce temps, une vraie panne passerait inaperçue. Compté sur l'enregistrement de la pompe saine. |
 
 ## 2. Inspection des tôles
 
@@ -48,6 +49,8 @@ Sur la validation, les deux tailles de réseau coûtent presque la même chose (
 | Coût par tôle | 89,8 € | **25,2 €** |
 | Marge d'incertitude à 95 % sur le coût | 82,8 à 97,3 € | 22,0 à 28,6 € |
 
+Les 2,3 fausses alertes par tôle comprennent toutes les alertes en trop : celles posées sur une zone saine, mais aussi les cadres mal placés ou en double sur un vrai défaut.
+
 Le réseau se justifie pour **trouver** les défauts, pas pour les **nommer** : la méthode classique donne déjà le bon type sur 99,5 % des tôles. C'est sur la position qu'elle échoue, car le contraste de certains défauts est trop faible.
 
 ![Résultats par type de défaut sur le test.](resultats/figures/toles_par_type.png){14}
@@ -62,7 +65,7 @@ Le détecteur attribue une confiance à chaque cadre. Comme un défaut manqué c
 
 ### Sur la vraie ligne, la plupart des tôles seront saines
 
-Toutes nos photos contiennent au moins un défaut. Pour estimer le comportement sur une tôle saine, nous avons compté les alertes posées sur les zones sans défaut. C'est un **ordre de grandeur**, pas une mesure. Le seuil doit alors suivre la part de tôles défectueuses :
+Toutes nos photos contiennent au moins un défaut. Pour estimer le comportement sur une tôle saine, nous avons compté seulement les alertes posées sur les zones sans défaut. Leur nombre (1,2 au seuil de 0,06) est donc plus faible que les 2,3 fausses alertes par tôle du tableau précédent. C'est un **ordre de grandeur**, pas une mesure. Le seuil doit alors suivre la part de tôles défectueuses :
 
 | Tôles défectueuses | Seuil | Défauts vus | Alertes par tôle saine | Coût par tôle | Coût sans aucun contrôle |
 |---|---|---|---|---|---|
@@ -140,6 +143,13 @@ Nous avons comparé trois méthodes classiques (carte de contrôle, Isolation Fo
 | Autoencodeur à convolutions | 12 | 20 | 38 % | 111 700 € |
 | Autoencodeur LSTM | 12 | 19 | 43 % | 112 400 € |
 
+Le coût total additionne les pannes manquées, les fausses alertes et le temps où l'alarme allumée à tort masquerait une panne :
+
+| Méthode | Pannes manquées | Fausses alertes | Alarme qui masque | Total |
+|---|---|---|---|---|
+| ACP, référence fixe | 3 × 20 000 € | 10 × 200 € | 97 % × 20 000 € | 81 400 € |
+| ACP, référence glissante | 4 × 20 000 € | 14 × 200 € | 65 % × 20 000 € | 95 800 € |
+
 Sans surveillance, les 17 pannes coûteraient 340 000 €. Trois constats :
 
 - **Le deep learning n'apporte rien ici.** Les deux réseaux coûtent plus cher que l'ACP.
@@ -213,7 +223,7 @@ Presque toutes les erreurs se trouvent dans la colonne « manqué », très peu 
 | Référence | 0,41 | 0,67 | 0,51 |
 | Détecteur retenu | 0,49 | 0,94 | 0,65 |
 
-Le F1 du détecteur paraît modeste, à cause de sa précision : une alerte sur deux tombe hors d'un défaut annoté. C'est voulu. Le F1 compte une fausse alerte et un défaut manqué comme aussi graves, alors que nous supposons le second vingt fois plus cher. C'est pourquoi nous ne réglons pas le seuil sur le F1, qui pousserait à réduire les alertes au prix de défauts manqués.
+Le F1 du détecteur paraît modeste, à cause de sa précision : une alerte sur deux est en trop (zone saine, cadre mal placé ou doublon). C'est voulu. Le F1 compte une fausse alerte et un défaut manqué comme aussi graves, alors que nous supposons le second vingt fois plus cher. C'est pourquoi nous ne réglons pas le seuil sur le F1, qui pousserait à réduire les alertes au prix de défauts manqués.
 
 ### Pompes : ce que le F1 ne voit pas
 
