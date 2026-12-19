@@ -3,7 +3,7 @@
 Application au deep learning, ING3 option IA, CY Tech. Le projet étudie deux besoins d'une aciérie : l'inspection des
 tôles par caméra (y compris un défaut rare, connu par 15 images) et la détection de pannes sur des pompes.
 
-**Membres du groupe : À COMPLÉTER (prénom, nom et dossier de TD de chacun).**
+**Membres du groupe :** Besma Saidi, Mehdi Sekkat et Céliane Vinayakam.
 
 ## Installation
 

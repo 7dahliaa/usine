@@ -2,6 +2,8 @@
 
 Rapport à la direction de l'usine. Projet Usine 4.0, ING3 option IA, CY Tech.
 
+**Auteurs :** Besma Saidi, Mehdi Sekkat et Céliane Vinayakam.
+
 ## 1. Notre réponse en une page
 
 | Besoin | Recommandation | Pourquoi |
