@@ -10,8 +10,7 @@ tôles par caméra (y compris un défaut rare, connu par 15 images) et la détec
 Il faut [uv](https://docs.astral.sh/uv/getting-started/installation/), qui installe aussi la bonne version de Python.
 
 ```bash
-# À COMPLÉTER : adresse du dépôt du groupe
-git clone <adresse-du-depot> usine
+git clone https://github.com/7dahliaa/usine.git
 cd usine
 uv sync
 ```
