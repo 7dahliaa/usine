@@ -29,8 +29,13 @@ uv run python projet/pipeline.py
 Cette commande charge les données, reprend les poids sauvegardés, refait tous les réglages sur la validation, mesure les
 résultats sur le test et trace les figures.
 
-**Durée mesurée : 5 min 18 s** sur un Mac M4 (16 Go), téléchargement des données compris. Les détecteurs tournent sur le
-processeur, sans carte graphique. Nous n'avons pas mesuré la durée sur une machine de l'école.
+**Durée mesurée**, téléchargement des données compris :
+
+- **5 min 18 s** sur un Mac M4 (16 Go) ;
+- **25 min 13 s** sur un ordinateur de l'école (Windows), après environ 4 minutes d'installation avec `uv sync`.
+
+Les détecteurs tournent sur le processeur, sans carte graphique : la durée dépend donc beaucoup de la machine. Les deux
+machines donnent les mêmes résultats.
 
 | Option | Effet |
 |---|---|
