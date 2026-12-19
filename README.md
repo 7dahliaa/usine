@@ -15,7 +15,7 @@ cd usine
 uv sync
 ```
 
-Les données ne sont pas dans le dépôt. Au premier lancement, le pipeline les télécharge dans `donnees/` : NEU-DET depuis
+Les données ne sont pas dans le dépôt. Au premier lancement le pipeline les télécharge dans `donnees/` : NEU-DET depuis
 Kaggle (27 Mo, sans compte) et SKAB. Si Kaggle est inaccessible, téléchargez le jeu `kaustubhdikshit/neu-surface-defect-database`
 et décompressez-le dans `donnees/NEU/`.
 
@@ -51,5 +51,5 @@ Un nouvel entraînement ne redonne pas exactement les mêmes poids : les chiffre
 | `projet/resultats/figures/` | les figures du rapport |
 | `projet/sauvegardes/` | les poids des modèles et les calculs longs |
 
-Le code est décrit fichier par fichier dans [`projet/README.md`](projet/README.md).
+Le code est décrit fichier par fichier dans [`projet/README.md`](projet/README.md). 
 
