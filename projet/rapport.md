@@ -231,3 +231,4 @@ Ces indicateurs se calculent seconde par seconde, sur les 17 enregistrements ave
 Selon le F1, l'ACP à référence fixe serait de loin la meilleure. Or son alarme reste allumée 97 % du temps sur la pompe saine, qui n'entre pas dans ce calcul. Le F1 ne dit pas non plus si l'alerte arrive à temps. C'est pourquoi nous jugeons les pompes panne par panne (alerte en moins de deux minutes, fausses alertes, coût) plutôt que seconde par seconde.
 
 **Usage de l'IA.**
+ Nous avons utilisé un assistant d'IA (Claude) pendant les TD, pour nous faire expliquer des notions du cours (IoU, NMS, mAP, choix du seuil), pour obtenir de l'aide sur certaines fonctions à compléter, et pour nous aider à formuler certaines réponses. Pour le projet, nous avons choisi nous-mêmes le découpage en parties, les modèles, les métriques et les hypothèses de coût, en nous appuyant sur les étapes « brique projet » des TD.
